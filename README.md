@@ -18,3 +18,14 @@ git push origin master
 git pull origin master
 
 ```
+
+# Python Foundation:
+
+- Primative Variable
+- Function
+- Object
+- Class
+- Class deep dive
+- Operation & Condition
+- Loops
+- .....
