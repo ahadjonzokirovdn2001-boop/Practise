@@ -1,0 +1,31 @@
+''' FUNCTIONS
+(1) DEFINE VA CALL
+(2) Parametr vs Argument
+(3) Keyword & default arguments
+(4) Scope
+'''
+
+
+print("==== Define vs Call======")
+# build in function > print() type()
+# Function -  reusable block of code!
+# instead of block {} in JAva, Python uses indenation!
+
+
+# DEFINE - Parametr
+def great(a):
+    print(f"How do you do, {a}")
+
+
+def greating(b):
+    print("greating is executed")
+    return f"Hi {b}"
+
+
+# CALL  -Argument
+# great("Albert")
+result1 = great("Albert")
+print("result1:", result1)
+
+result2 = greating("Albert")
+print("result2:", result2)
