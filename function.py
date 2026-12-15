@@ -29,3 +29,22 @@ print("result1:", result1)
 
 result2 = greating("Albert")
 print("result2:", result2)
+
+
+print("==== Keyword & default arguments======")
+
+# DEFINE
+
+
+def give_great(name, age=22):
+    print("give_great is executed")
+    return f"Hi {name}, you are {age} years old!"
+
+
+# CALL
+
+result3 = give_great(name="Albert", age=26)
+print("result3:", result3)
+
+result4 = give_great("John")
+print("result4:", result4)
