@@ -48,3 +48,29 @@ print("result3:", result3)
 
 result4 = give_great("John")
 print("result4:", result4)
+
+
+print("==== Scope======")
+
+
+b = 100  # 3
+
+# define
+
+
+# def calculate(a, b):  # 2
+#     c = a * b  # 1
+#     print(f"the c value: {c}")
+
+
+# # call
+# calculate(5, 100)
+
+
+def calculate(a):  # 2
+    c = a * b  # 1
+    print(f"the c value: {c}")
+
+
+# call
+calculate(5)
