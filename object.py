@@ -71,3 +71,37 @@ else:
     print("Executed successfully without errors")
 finally:
     print("Final closing logic")
+
+    # ======================================================
+
+
+try:
+    print("passed here")
+    # a = car_dict.speed
+    result = car_dict["origin"]
+    print("result", result)
+except (KeyError, AttributeError) as err:
+    print("ERROR:", err)
+
+else:
+    print("Executed successfully without errors")
+finally:
+    print("Final closing logic")
+
+    # ===========================================================
+
+    # AGAR HAR QANDAY ERRORNI OTQAZIB YUBORIB KORSAT DESAK
+
+
+try:
+    print("passed here")
+    a = car_dict.speed
+    result = car_dict["origin"]
+    print("result", result)
+except Exception as err:
+    print("General ERROR:", err)
+
+else:
+    print("Executed successfully without errors")
+finally:
+    print("Final closing logic")
